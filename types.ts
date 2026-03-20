@@ -102,6 +102,7 @@ export const VALID_USERS: User[] = [
   { u: 'judy02', p: '123456' },
   { u: 'judy03', p: '123456' },
   { u: 'demotool', p: '123456' },
+  { u: 'vantran', p: '123456' },
   { u: 'xuanluong', p: '1234567890' },
   { u: 'huenguyen', p: '1234567890' },
   { u: 'lananh.iedv@gmail.com', p: '1234567890' },
